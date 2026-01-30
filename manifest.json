@@ -1,0 +1,44 @@
+{
+  "name": "QR Code Generator",
+  "version": "1.0.0",
+  "description": "A Python application for generating QR codes from URLs",
+  "author": "Gyanvlon",
+  "company": "Biox Systems",
+  "date": "2026-01-24",
+  "main": "qr_code_generator.py",
+  "requirements": {
+    "python": ">=3.7",
+    "packages": [
+      "qrcode[pil]==7.4.2",
+      "Pillow==10.2.0"
+    ]
+  },
+  "features": [
+    "URL to QR code conversion",
+    "Custom filename support",
+    "Automatic timestamping",
+    "URL validation",
+    "Interactive CLI",
+    "Error handling"
+  ],
+  "environment": {
+    "ide": "Visual Studio Code or any Python-compatible IDE",
+    "vcs": "GitHub"
+  },
+  "output": {
+    "format": "PNG",
+    "default_size": "290x290 pixels",
+    "colors": {
+      "foreground": "black",
+      "background": "white"
+    }
+  },
+  "usage": {
+    "command": "python qr_code_generator.py",
+    "interactive": true
+  },
+  "repository": {
+    "type": "git",
+    "platform": "GitHub"
+  }
+}
